@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ChevronDown, Mail, Phone, Github, Briefcase, Users, Code, BarChart, Twitter, Menu, X } from 'lucide-react'
+import { ChevronDown, Mail, Phone, Github, Linkedin, Briefcase, Users, Code, BarChart, Twitter, Menu, X } from 'lucide-react'
 
 const sections = ['Home', 'Bio', 'Portfolio', 'Contact']
 
@@ -284,8 +284,16 @@ export default function Portfolio() {
 function HomeSection() {
   return (
     <div className="text-center">
-      <h2 className="text-5xl font-bold mb-4">Welcome</h2>
-      <p className="text-xl">I&apos;m Steve Ferguson, a Senior Technical Solutions Specialist with 20 years&apos; experience delivering solutions for top consultancies. <br/><br/>I&apos;ve honed my skills leading teams, developing business-critical applications, and engineering innovative survey solutions that leverage cutting-edge technology. <br/><br/>Collaborating with researchers, analysts, finance teams or end-clients, I turn complex requirements into intuitive systems that drive insights and innovation.</p>
+      <h2 className="text-4xl sm:text-5xl font-bold mb-4">Hi, I&apos;m Steve</h2>
+      <p className="text-lg sm:text-xl mb-4">
+        I build surveys, and the tools and automation that make them faster and more reliable.
+      </p>
+      <p className="text-lg sm:text-xl mb-4">
+        I&apos;ve spent 20 years in market research technology. Today I&apos;m Senior Programmer at STRAT7 Incite, where I look after the agency&apos;s survey programming.
+      </p>
+      <p className="text-lg sm:text-xl">
+        Outside work I design and run my own web projects, with AI agents doing much of the building.
+      </p>
     </div>
   )
 }
@@ -294,66 +302,63 @@ function BioSection() {
   return (
     <div className="text-center">
       <h2 className="text-3xl sm:text-4xl font-bold mb-4 sm:mb-6">Me</h2>
-      <p className="text-lg sm:text-xl mb-4 sm:mb-6">
-        Seasoned technical consultant with 20 years in market research, specializing in data and web technologies.
+      <p className="text-base sm:text-xl mb-4 sm:mb-6">
+        A self-taught programmer who likes spotting a gap, then building something to fill it.
       </p>
-      <div className="grid grid-cols-2 gap-4 sm:gap-6 mb-4 sm:mb-6">
+      <div className="grid grid-cols-2 gap-4 sm:gap-6">
         <div className="flex flex-col items-center">
-          <Briefcase className="w-6 h-6 sm:w-8 sm:h-8 mb-2 text-blue-400" />
-          <h3 className="text-base sm:text-lg font-semibold mb-1">Industry</h3>
+          <Code className="w-6 h-6 sm:w-8 sm:h-8 mb-2 text-blue-400" />
+          <h3 className="text-base sm:text-lg font-semibold mb-1">Survey platforms</h3>
           <p className="text-xs sm:text-sm">
-            STRAT7 Incite (strategic research and planning) and Dynata (global data solutions leader).
+            20 years across Decipher/Forsta, Confirmit and Sawtooth. I helped move STRAT7 Incite from Confirmit to Decipher.
+          </p>
+        </div>
+        <div className="flex flex-col items-center">
+          <BarChart className="w-6 h-6 sm:w-8 sm:h-8 mb-2 text-blue-400" />
+          <h3 className="text-base sm:text-lg font-semibold mb-1">Automation</h3>
+          <p className="text-xs sm:text-sm">
+            Python, JavaScript and Apps Script. I co-built a finance reporting tool that was used company-wide for several years.
           </p>
         </div>
         <div className="flex flex-col items-center">
           <Users className="w-6 h-6 sm:w-8 sm:h-8 mb-2 text-blue-400" />
           <h3 className="text-base sm:text-lg font-semibold mb-1">Leadership</h3>
           <p className="text-xs sm:text-sm">
-            Led 10+ member teams and outsource resources in survey programming and data collection.
+            Led a team of 11 across the UK and India at Research Now (later Dynata).
           </p>
         </div>
         <div className="flex flex-col items-center">
-          <Code className="w-6 h-6 sm:w-8 sm:h-8 mb-2 text-blue-400" />
-          <h3 className="text-base sm:text-lg font-semibold mb-1">Technical</h3>
+          <Briefcase className="w-6 h-6 sm:w-8 sm:h-8 mb-2 text-blue-400" />
+          <h3 className="text-base sm:text-lg font-semibold mb-1">Microsoft</h3>
           <p className="text-xs sm:text-sm">
-            Developed full-stack and stand-alone applications for financial reporting and project management, and automation tasks.
-          </p>
-        </div>
-        <div className="flex flex-col items-center">
-          <BarChart className="w-6 h-6 sm:w-8 sm:h-8 mb-2 text-blue-400" />
-          <h3 className="text-base sm:text-lg font-semibold mb-1">Data</h3>
-          <p className="text-xs sm:text-sm">
-            Collection, analysis and reporting of complex data into actionable insights for hundreds of clients.
+            Six months on secondment in San Francisco, leading and supporting Microsoft&apos;s survey scripting team.
           </p>
         </div>
       </div>
-      <p className="text-xl">
-        Bridging data collection, analysis, and development to drive growth and solve business challenges.
-      </p>
     </div>
   )
 }
 
 function PortfolioSection() {
   const projects = [
+    { title: 'Community forum', description: 'A custom site for my part of London, launching soon. PHP, MySQL, Redis and Docker, on a server I run.' },
+    { title: 'AI job desk', description: 'Claude and Gemini pick up queued jobs, build them in GitHub and hand them back for my sign-off.' },
+    { title: 'Survey bot checks', description: 'Hidden-field traps and Cloudflare Turnstile, to help catch bots in Decipher surveys.' },
     { title: 'PIP', description: 'A full-stack project management and financial reporting tool.' },
-    { title: 'ConRed', description: 'A batch search/replace tool to automate redaction and parsing for ML.' },
-    { title: 'XML-converter', description: 'A trained LLM to produce survey software XML output.' },
-    { title: 'excel-translator', description: 'A survey translation excel output tool utilising Google\'s API.' },
-    { title: 'brand-analyser', description: 'A web scraper with rudimentary analysis for brand mentions (PR).' },
-    { title: 'Taiten', description: 'An AI Agent that helps with my personsal tasks.' },
+    { title: 'ConRed', description: 'Batch search and replace that automates redacting and parsing text for machine learning.' },
+    { title: 'XML-converter', description: 'A trained LLM that writes survey software XML.' },
   ]
 
   return (
     <div className="max-w-4xl">
-      <h2 className="text-3xl sm:text-4xl font-bold mb-6 sm:mb-8 text-center">Work</h2>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-        {projects.map((project, index) => (
+      <h2 className="text-3xl sm:text-4xl font-bold mb-4 sm:mb-8 text-center">Work</h2>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-6">
+        {projects.map((project) => (
           <div 
-            key={index} 
+            key={project.title} 
             className="bg-gray-800 bg-opacity-10 p-2 rounded-lg backdrop-blur-sm"
           >
-            <h3 className="text-lg sm:text-xl font-semibold mb-2">{project.title}</h3>
+            <h3 className="text-base sm:text-xl font-semibold mb-1 sm:mb-2">{project.title}</h3>
             <p className="text-sm sm:text-base">{project.description}</p>
           </div>
         ))}
@@ -372,6 +377,9 @@ function ContactSection() {
         </a>
         <a href="tel:+447846378964" className="flex items-center">
           <Phone className="mr-2" /> +447846378964
+        </a>
+        <a href="https://www.linkedin.com/in/steveferguson3000" target="_blank" rel="noopener noreferrer" className="flex items-center">
+          <Linkedin className="mr-2" /> LinkedIn
         </a>
         <a href="https://github.com/BetaMac" target="_blank" rel="noopener noreferrer" className="flex items-center">
           <Github className="mr-2" /> GitHub
