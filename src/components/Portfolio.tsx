@@ -343,10 +343,10 @@ function PortfolioSection() {
   const projects = [
     { title: 'Community forum', description: 'A custom site for my part of London, launching soon. PHP, MySQL, Redis and Docker, on a server I run.' },
     { title: 'AI job desk', description: 'Claude and Gemini pick up queued jobs, build them in GitHub and hand them back for my sign-off.' },
-    { title: 'Survey bot checks', description: 'Hidden-field traps and Cloudflare Turnstile, to help catch bots in Decipher surveys.' },
     { title: 'PIP', description: 'A full-stack project management and financial reporting tool.' },
     { title: 'ConRed', description: 'Batch search and replace that automates redacting and parsing text for machine learning.' },
     { title: 'XML-converter', description: 'A trained LLM that writes survey software XML.' },
+    { title: 'excel-translator', description: 'Translates surveys and exports them to Excel, using Google\'s API.' },
   ]
 
   return (
